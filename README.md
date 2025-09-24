@@ -8,3 +8,6 @@ Screenshot Aplikasi (Pertemuan 2)
 
 Video Aplikasi (Pertemuan 3)
 ![Video Aplikasi](app/docs/videos/screen_recording.gif)
+
+Video Aplikasi (Pertemuan 4)
+![Video Aplikasi](app/docs/videos/screen_recording_4.gif)
